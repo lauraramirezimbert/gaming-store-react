@@ -4,6 +4,17 @@ Gaming Store es una tienda online de productos gamer desarrollada con React. Per
 
 También cuenta con registro e inicio de sesión de usuarios y un panel de administración para gestionar los productos de la tienda.
 
+
+📚 Sobre el proyecto
+
+Este proyecto fue realizado como trabajo final del curso de React JS.
+
+Durante su desarrollo pude poner en práctica los conocimientos aprendidos durante el curso.
+
+También fue una oportunidad para aprender a resolver errores, conectar la aplicación con una base de datos y publicar el proyecto para que pueda utilizarse online.
+
+Fue un proceso de mucho aprendizaje y práctica, en el que fui incorporando nuevas funcionalidades hasta llegar a la versión final de Gaming Store.
+
 🚀 Tecnologías utilizadas
 
 React 19: desarrollo de interfaces.
